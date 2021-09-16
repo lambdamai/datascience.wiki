@@ -61,4 +61,4 @@
 
 ![установка библиотеки BeautyfullSoup4](https://raw.githubusercontent.com/wiki/lambdamai/lambda-help/pics/11.png)
 
-Большое спасибо @murych за написание столь подробной инструкции
+Большое спасибо [@murych](https://github.com/murych) за написание столь подробной инструкции
