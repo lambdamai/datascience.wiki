@@ -10,28 +10,28 @@
 
 - Скачиваем установщик с [официального сайта](https://www.python.org/)
 
-![главная страница](pics/1.png)
+![главная страница](https://raw.githubusercontent.com/wiki/lambdamai/lambda-help/pics/1.png)
 
-![страница скачивания](pics/2.png)
+![страница скачивания](https://raw.githubusercontent.com/wiki/lambdamai/lambda-help/pics/2.png)
 
 - Запускаем установщик с правами администратора
 
-![запуск установщика](pics/3.png)
+![запуск установщика](https://raw.githubusercontent.com/wiki/lambdamai/lambda-help/pics/3.png)
 
 - При установке выбираем опции, как на изображениях (не обязательно, но так гарантируется правильная работа :ok_hand:)
 
-![установка 1](pics/4.png)
+![установка 1](https://raw.githubusercontent.com/wiki/lambdamai/lambda-help/pics/4.png)
 
-![установка 2](pics/5.png)
+![установка 2](https://raw.githubusercontent.com/wiki/lambdamai/lambda-help/pics/5.png)
 
-![установка 3](pics/6.png)
+![установка 3](https://raw.githubusercontent.com/wiki/lambdamai/lambda-help/pics/6.png)
 
 - Проверяем установку
 	- Открываем командную строку, водим `python`
 
-![командная строка](pics/7.png)
+![командная строка](https://raw.githubusercontent.com/wiki/lambdamai/lambda-help/pics/7.png)
 
-![тест](pics/8.png)
+![тест](https://raw.githubusercontent.com/wiki/lambdamai/lambda-help/pics/8.png)
 
 ----------------
 
@@ -39,7 +39,7 @@
 
 В теории, в Python 3.x `pip` устанавливается автоматически вместе с самим пайтоном
 
-![стандартный pip](pics/9.png)
+![стандартный pip](https://raw.githubusercontent.com/wiki/lambdamai/lambda-help/pics/9.png)
 
 Однако, если этого не произошло, то это легко исправить:
 - скачать [этот](https://bootstrap.pypa.io/get-pip.py) установочный файл
@@ -47,7 +47,7 @@
 - открыть в ней командную строку
 - ввести `python get-pip.py`
 
-![ручная установка pip](pics/10.png)
+![ручная установка pip](https://raw.githubusercontent.com/wiki/lambdamai/lambda-help/pics/10.png)
 
 **Готово!**
 
@@ -55,10 +55,10 @@
 - открыть командную строку
 - ввести в ней `pip install requests`
 
-![установка библиотеки requests](pics/12.png)
+![установка библиотеки requests](https://raw.githubusercontent.com/wiki/lambdamai/lambda-help/pics/12.png)
 
 - ввести в ней `pip install BeautyfullSoup4`
 
-![установка библиотеки BeautyfullSoup4](pics/11.png)
+![установка библиотеки BeautyfullSoup4](https://raw.githubusercontent.com/wiki/lambdamai/lambda-help/pics/11.png)
 
 Большое спасибо @murych за написание столь подробной инструкции
